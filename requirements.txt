@@ -1,0 +1,8 @@
+python-telegram-bot==20.7
+aiohttp==3.9.5
+asyncio==3.4.3
+requests
+web3
+solana
+matplotlib
+pandas
